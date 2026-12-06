@@ -36,13 +36,23 @@ Están como marcadores en `index.html`; búscalos con `TODO`, `PENDIENTE` o `57X
 - Video del paso 2: el comentario dentro de `.video-frame` trae el código listo para YouTube o para un archivo local.
 - Datos de la pantalla 5 que venían del prototipo: `[VEREDA, MUNICIPIO]`, `[FECHA]`, `[% DE REFERENCIA]` y la foto de la familia productora.
 
+## Marca
+
+- Lema oficial: **"Del territorio a su hogar"** (trato de usted). Va en el `<title>`, en la etiqueta del hero y en el logo. El titular del hero ("Del campo a tu mesa…") es otro texto del brief y se mantiene.
+- Logos originales del usuario en `images/` (`Logo principal@2x.png`, `Logo en negativo@2x.png`, `Versión apilada@2x.png`, `Ícono y favicon@2x.png`); no se deben editar. Las versiones web se derivan de ellos con Python (Pillow + numpy): se recorta el margen y el fondo sólido se convierte en transparencia.
+  - `logo-header.png`: logo principal sin el lema, para el menú.
+  - `logo-negativo.png`: logo en negativo, para el pie de página.
+  - `logo.png`: logo principal completo.
+  - `favicon-32.png`, `favicon-64.png`, `apple-touch-icon.png`: recortados del ícono de app.
+  - En `logo-header.png` y `logo.png` la casita blanca dentro de la hoja quedó transparente; deja ver el fondo, así que solo deben ir sobre fondos claros.
+
 ## Sistema de diseño
 
 `DESIGN.md` es la fuente de verdad del estilo. `.claude/skills/design-system/SKILL.md` contiene los mismos tokens como skill; el bloque entre los comentarios `TYPEUI_SH_MANAGED_START/END` lo genera la herramienta typeui.sh, así que no debe editarse a mano.
 
 - Definir los tokens de `DESIGN.md` como custom properties de CSS en `:root` y usar solo esos tokens en los componentes, nunca valores hex sueltos.
 - Fuente: Plus Jakarta Sans (Google Fonts), base 16px / 25.6px de interlineado.
-- Azul de acción `color.surface.raised` (#0067ee), texto principal `color.text.primary` (#052451), fondos de sección `color.surface.strong` (#f2f7fe), sombras `shadow.1`–`shadow.3`, botones tipo píldora (`radius.2xl`).
+- Paleta verde elegida por el usuario (reemplaza los azules de `DESIGN.md`; los valores están en `:root` de `styles.css`): acción #137A43, títulos #022009 y acento #25A760. El acento no llega a 4.5:1 sobre blanco, así que solo se usa en fondos, iconos y marcas, y sobre él el texto va en #022009 (`--color-on-accent`). El texto secundario usa #4A6656 para cumplir AA. Fondos de sección: verde pálido #EEF7F1. Se mantienen la fuente, los radios y los botones tipo píldora (`radius.2xl`).
 - Los tokens se extrajeron de una página de Clientify. Se replica solo el **estilo visual**; la marca, los textos, los logos y las imágenes de Clientify no deben aparecer en mercaTCAM.
 
 Peculiaridades de los tokens:

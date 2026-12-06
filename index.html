@@ -3,11 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>mercaTCAM · Del campo a tu mesa</title>
+<title>mercaTCAM · Del territorio a su hogar</title>
 <meta name="description" content="mercaTCAM conecta asociaciones de productores con compradores: pedidos por WhatsApp, precio justo y canastas con QR para saber de dónde viene lo que comes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="theme-color" content="#137a43">
+<meta property="og:title" content="mercaTCAM · Del territorio a su hogar">
+<meta property="og:description" content="Del campo a tu mesa, con precio justo y sin intermediarios.">
+<meta property="og:image" content="https://dsw-cristhianperezponce.github.io/mercatcam-landing/images/Versi%C3%B3n%20apilada%402x.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,9 +22,8 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="logo" href="#inicio" aria-label="mercaTCAM, ir al inicio">
-      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
-      <span>merca<strong>TCAM</strong></span>
+    <a class="logo" href="#inicio" title="Ir al inicio">
+      <img src="images/logo-header.png" alt="mercaTCAM" width="238" height="40">
     </a>
     <nav aria-label="Navegación principal">
       <ul class="nav-links">
@@ -36,13 +42,18 @@
   <!-- 1. Hero -->
   <section class="hero" id="inicio">
     <div class="container hero-inner">
-      <p class="eyebrow">Comercio justo desde Nariño</p>
-      <h1>Del campo a tu mesa, con precio justo y sin intermediarios</h1>
+      <p class="eyebrow">Del territorio a su hogar</p>
+      <h1>Del campo a tu mesa, con <span class="highlight">precio justo</span> y sin intermediarios</h1>
       <p class="lead">Las asociaciones campesinas venden directo por WhatsApp y tú recibes una canasta fresca con un código QR que te cuenta quién la cultivó.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="#productores">Soy productor</a>
         <a class="btn btn-secondary btn-lg" href="#compradores">Quiero comprar</a>
       </div>
+      <ul class="trust-list">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Sin descargar apps</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Pago transparente</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Trazabilidad con QR</li>
+      </ul>
     </div>
   </section>
 
@@ -262,8 +273,8 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p><strong>mercaTCAM</strong> · Del campo a tu mesa, con precio justo.</p>
-    <p>© 2026 mercaTCAM</p>
+    <a class="footer-logo" href="#inicio" title="Volver al inicio"><img src="images/logo-negativo.png" alt="mercaTCAM, del territorio a su hogar" width="300" height="57" loading="lazy"></a>
+    <p>© 2026 mercaTCAM · Comercio justo desde Nariño</p>
   </div>
 </footer>
 </body>
